@@ -1,0 +1,64 @@
+
+/*
+Problem: Implement Queue using Stacks
+LeetCode: 232
+Topic: Stack, Queue
+Difficulty: Easy
+Time Complexity: O(n) for push, O(1) for pop, peek and empty
+Space Complexity: O(n)
+*/
+
+/*Approach ->
+1. I used two stacks to implement the queue.
+2. First, I move all elements from the second stack to the first stack.
+3. Then I push the new element into the first stack.
+4. After that, I move all elements back to the second stack.
+5. By doing this the oldest element always stays at the top of the second stack, so pop and peek can be done directly.
+6. For empty, I simply check whether the second stack is empty or not.
+*/
+
+class MyQueue {
+public:
+    
+    stack<int> s ; 
+    stack<int> q ;
+
+    MyQueue() {
+        
+    }
+    
+    void push(int x) {
+        while(!q.empty()){
+            int val = q.top();
+            s.push(val);
+            q.pop();
+        }
+        s.push(x);
+        while(!s.empty()){
+            int val = s.top();
+            q.push(val);
+            s.pop();
+        }
+        return ;
+    }
+    
+    int pop() {
+        int x  = q.top();
+        q.pop();
+        return x ;        
+    }
+    
+    int peek() {
+        return q.top();
+    }
+    
+    bool empty() {
+        if(q.empty()){
+            return true ;
+        }
+        else{
+            return false ;
+        }
+        
+    }
+};
