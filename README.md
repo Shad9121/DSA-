@@ -6,6 +6,7 @@ A collection of my Data Structures and Algorithms solutions in C++, documenting 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Shad9121/DSA-/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/Shad9121/DSA-/tree/master/0225-implement-stack-using-queues) |
 | [0901-online-stock-span](https://github.com/Shad9121/DSA-/tree/master/0901-online-stock-span) |
 ## Design
@@ -25,4 +26,12 @@ A collection of my Data Structures and Algorithms solutions in C++, documenting 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Shad9121/DSA-/tree/master/0901-online-stock-span) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Shad9121/DSA-/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Shad9121/DSA-/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
