@@ -7,16 +7,14 @@ public:
             if (idx > tickets.size() - 1) {
                 idx = 0;
             }
-            while (tickets[idx] == 0) {
+            if (tickets[idx] > 0) {
+                tickets[idx]--;
                 idx++;
-                if (idx > tickets.size() - 1) {
-                    idx = 0;
-                }
-            }
+                time++;
 
-            tickets[idx]--;
-            idx++;
-            time++;
+            } else {
+                idx++;
+            }
         }
         return time;
     }
