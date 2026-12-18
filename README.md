@@ -19,6 +19,7 @@ A collection of my Data Structures and Algorithms solutions in C++, documenting 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Shad9121/DSA-/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shad9121/DSA-/tree/master/0387-first-unique-character-in-a-string) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Shad9121/DSA-/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -44,4 +45,12 @@ A collection of my Data Structures and Algorithms solutions in C++, documenting 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Shad9121/DSA-/tree/master/0387-first-unique-character-in-a-string) |
+## Array
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Shad9121/DSA-/tree/master/2073-time-needed-to-buy-tickets) |
+## Simulation
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Shad9121/DSA-/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
